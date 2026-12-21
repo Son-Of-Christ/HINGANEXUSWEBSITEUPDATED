@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /baza-agronome/dashboard
+Disallow: /baza-agronome/login
+Disallow: /baza-agronome/register
+
+Sitemap: https://hinganexus.com/sitemap.xml

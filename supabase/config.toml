@@ -1,0 +1,18 @@
+# HINGANEXUS Supabase configuration
+
+project_id = "hinganexus"
+
+[functions.partnership-notify]
+verify_jwt = false
+
+[functions.email-dispatcher]
+verify_jwt = false
+
+[functions.manage-admin-users]
+verify_jwt = false
+
+[functions.baza-admin]
+verify_jwt = false
+
+[functions.baza-cleanup]
+verify_jwt = false

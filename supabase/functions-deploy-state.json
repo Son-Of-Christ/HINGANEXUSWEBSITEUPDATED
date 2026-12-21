@@ -1,0 +1,25 @@
+{
+  "projectId": "73247295",
+  "functions": {
+    "baza-admin": {
+      "hasChanged": false,
+      "hash": "67b93d335ea0a854be941ef8ac6dd137f62086179059d002433d2dd1be7ca156"
+    },
+    "baza-cleanup": {
+      "hasChanged": false,
+      "hash": "0f4c26c375322ce99633d098b88048f90f24e1d06783752f8b3e49194d4671c8"
+    },
+    "email-dispatcher": {
+      "hasChanged": false,
+      "hash": "382d3c30dd1b890b2a2c5293a0ac9a8fbd5a051ed4f5f2e53508dee48d6baff1"
+    },
+    "manage-admin-users": {
+      "hasChanged": false,
+      "hash": "f1da5c4e0e5236f8f5a106b72edc464bb505b63c967199863ca4f6e3dad0cfdf"
+    },
+    "partnership-notify": {
+      "hasChanged": false,
+      "hash": "d15061a3cd4403d59251f12194d55c38a6f06d8a0c0149d1f299f768ec27bb7e"
+    }
+  }
+}
