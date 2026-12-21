@@ -72,6 +72,10 @@ const FAQ = [
     q: 'How are agronomists ranked?',
     a: 'Farmers who have consulted an agronomist can give a 1–5 star rating. Rankings use a fair weighted average that accounts for the number of reviews, so a single rating cannot push an agronomist to the top.',
   },
+  {
+    q: 'Why Join BazaAgronome as an Agronomist',
+    a: 'You are joining a panel of Agronomists which can be reached for Agriculture research and Consultation. Also if you get Higher Rating you receive Award Provided by HingaNexus to the Top Agronomists',
+  },
 ];
 
 const SEO_DESCRIPTION =

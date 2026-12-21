@@ -160,23 +160,19 @@ export function ServicesPage() {
       </section>
 
       {/* SEO-rich overview of what HINGANEXUS supplies and supports */}
-      <section className="container-xl pb-8">
-        <div className="mx-auto max-w-3xl text-sm leading-relaxed text-gray-600">
-          <p>
-            HINGANEXUS is a trusted agricultural company in Musanze, Northern Province,
-            Rwanda. We are <strong>suppliers of seeds, fruits and modern agricultural
-            products</strong>, and we run climate-controlled greenhouse projects,
-            scientific livestock farms and smart-farming innovation programs. Our work
-            attracts <strong>agricultural grants, agribusiness investors and institutional
-            partners</strong> who want measurable impact on food security in Rwanda and
-            across East Africa. Whether you are a buyer looking for reliable
-            <strong> fresh produce suppliers in Rwanda</strong>, an institution supporting
-            <strong> livestock farming grants</strong>, a student seeking
-            <strong> agricultural internships</strong>, or an organization that wants to
-            fund modern farming — our team welcomes your inquiry.
-          </p>
-        </div>
-      </section>
+      
+<section className="container-xl pb-8">
+  <div className="mx-auto max-w-3xl">
+    <p className="text-base font-normal leading-8 tracking-[0.01em] text-gray-600 sm:text-lg">
+      HINGANEXUS is an agricultural company based in Musanze, NorthernProvince, Rwanda, engaged in agricultural production and
+      the supplyof seeds, fresh fruits, agricultural produce and modern farming products. We also develop greenhouse cultivation, 
+      livestock production and smart-farming innovations. We serve buyers, farmers,agribusinesses and institutions while collaborating 
+      with investors,research organizations and development partners to advance sustainable agriculture, agricultural technology, food security
+      and agribusiness growth in Rwanda and across East Africa.
+    </p>
+  </div>
+</section>
+
     </div>
   );
 }

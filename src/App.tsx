@@ -1,3 +1,4 @@
+import { useVisitCounter } from '@/hooks/useVisitCounter';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes, Link, Outlet, useParams } from 'react-router-dom';
 import { AuthProvider } from '@/contexts/AuthContext';
@@ -101,6 +102,8 @@ function NotFoundPage() {
 }
 
 export default function App() {
+   useVisitCounter();
+
   return (
     <BrowserRouter>
       <AuthProvider>

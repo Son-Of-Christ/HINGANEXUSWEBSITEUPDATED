@@ -43,7 +43,7 @@ const statIcons: Record<string, typeof TrendingUp> = {
 
 export function HomePage() {
   useSeo({
-    title: 'HINGANEXUS | Modern Agriculture Research, Innovation & Livestock in Rwanda',
+    title: 'HINGANEXUS | Modern Agriculture Research & Innovation in Rwanda',
     description:
       'HINGANEXUS is a leading agricultural innovation company in Musanze, Northern Province, Rwanda. Suppliers of seeds, fruits and agricultural products — modern greenhouse farming, sustainable livestock production, agricultural grants and partnerships.',
     path: '/',
@@ -175,8 +175,8 @@ function HeroSection({
         {slides[index] ? (
           <div key={slides[index].id} className="max-w-3xl animate-fade-up">
             <span className="eyebrow bg-white/10 text-primary-200 backdrop-blur-sm">
-              <Sprout className="h-3.5 w-3.5" />
-              Agriculture, Innovation & Livestock Farming
+              
+              Agriculture Research, Innovation & Livestock Farming
             </span>
             <h1 className="mt-6 font-display text-4xl font-bold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-6xl">
               {slides[index].headline}

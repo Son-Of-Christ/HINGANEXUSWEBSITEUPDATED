@@ -99,5 +99,51 @@ html {
   scrollbar-width: thin;
   scrollbar-color: rgba(100, 116, 139, 0.4) transparent;
 }
+@keyframes baza-fall {
+  0% {
+    transform: translate3d(0, -15vh, 0) rotate(-20deg);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 0.9;
+  }
+
+  25% {
+    transform: translate3d(35px, 25vh, 0) rotate(55deg);
+  }
+
+  50% {
+    transform: translate3d(-25px, 55vh, 0) rotate(145deg);
+  }
+
+  75% {
+    transform: translate3d(30px, 85vh, 0) rotate(230deg);
+    opacity: 0.85;
+  }
+
+  92% {
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: translate3d(-20px, 120vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.baza-falling-element {
+  animation-name: baza-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .baza-falling-element {
+    animation: none;
+    display: none;
+  }
+}
 
 }

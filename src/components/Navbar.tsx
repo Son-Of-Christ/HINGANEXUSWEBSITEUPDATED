@@ -416,7 +416,7 @@ export function Navbar({ settings }: { settings: CompanySettings | null }) {
         <div className="container-xl flex h-9 items-center justify-between text-xs">
           <p className="flex items-center gap-2 text-white/80">
             <Sprout className="h-3.5 w-3.5 text-primary-300" />
-            Modern agriculture in Musanze, Northern Province — Rwanda
+             Agriculture Research & Innovation in Rwanda
           </p>
           <div className="flex items-center gap-5">
             <a
