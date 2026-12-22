@@ -697,13 +697,13 @@ const en = {
 
   agronomistRegisterTitle: 'Apply to Join the Agronomist Panel',
   agronomistRegisterSubtitle:
-    'Join our professional agronomist network. The membership fee is 2500 FRW.',
+    'Join our professional agronomist network. The membership fee is 10000 FRW.',
 
   agronomistPaymentInstructions:
-    'Your agronomist application has been submitted. To join the Agronomist Panel, pay the membership fee of 2500 FRW to 0786802046, registered in the name of Thierry Niyogisubizo. Hinga Nexus will verify your payment and review your application before approving your panel access.',
+    'Your agronomist application has been submitted. To join the Agronomist Panel, pay the membership fee of 10000 FRW to 0786802046, registered in the name of Thierry Niyogisubizo. Hinga Nexus will verify your payment and review your application before approving your panel access.',
 
   agronomistEmailConfirmPaymentInstructions:
-    'Your account has been created, but you must first confirm your email. Then log in using the same email and password to complete your agronomist application. Membership fee: 2500 FRW. Payment number: 0786802046. Recipient: Thierry Niyogisubizo. Hinga Nexus will verify your payment and review your application before approving your panel access.',
+    'Your account has been created, but you must first confirm your email. Then log in using the same email and password to complete your agronomist application. Membership fee: 10000 FRW. Payment number: 0786802046. Recipient: Thierry Niyogisubizo. Hinga Nexus will verify your payment and review your application before approving your panel access.',
 
   agronomistLoginNote:
     'Agronomists register themselves here and are approved by Hinga Nexus. Already approved? Log in with your email and password.',
@@ -869,13 +869,13 @@ const rw: BazaDict = {
   agronomistRegisterTitle:
     "Saba kwinjira mu itsinda ry'abahanga mu buhinzi",
   agronomistRegisterSubtitle:
-    "Injira mu ihuriro ry'abahanga mu buhinzi. Amafaranga yo kwinjira ni 2500 FRW.",
+    "Injira mu ihuriro ry'abahanga mu buhinzi. Amafaranga yo kwinjira ni 10000 FRW.",
 
   agronomistPaymentInstructions:
-    "Ubusabe bwawe bwo kwinjira muri Agronomist Panel bwoherejwe. Kugira ngo winjire muri iri tsinda, ohereza amafaranga y'ubunyamuryango angana na 2500 FRW kuri 0786802046, yanditse kuri Thierry Niyogisubizo. Hinga Nexus izagenzura ubwishyu n'ubusabe bwawe mbere yo kwemeza ko winjira muri panel.",
+    "Ubusabe bwawe bwo kwinjira muri Agronomist Panel bwoherejwe. Kugira ngo winjire muri iri tsinda, ohereza amafaranga y'ubunyamuryango angana na 10000 FRW kuri 0786802046, yanditse kuri Thierry Niyogisubizo. Hinga Nexus izagenzura ubwishyu n'ubusabe bwawe mbere yo kwemeza ko winjira muri panel.",
 
   agronomistEmailConfirmPaymentInstructions:
-    "Konti yawe yafunguwe, ariko ugomba kubanza kwemeza imeri yawe. Hanyuma winjire ukoresheje imeri n'ijambo ry'ibanga wakoresheje kugira ngo urangize ubusabe bwo kwinjira mu itsinda ry'abahanga mu buhinzi. Amafaranga yo kwinjira ni 2500 FRW. Nimero yo kwishyuriraho: 0786802046. Uwishyurwa ni Thierry Niyogisubizo. Hinga Nexus izagenzura ubwishyu n'ubusabe bwawe mbere yo kwemeza ko winjira muri panel.",
+    "Konti yawe yafunguwe, ariko ugomba kubanza kwemeza imeri yawe. Hanyuma winjire ukoresheje imeri n'ijambo ry'ibanga wakoresheje kugira ngo urangize ubusabe bwo kwinjira mu itsinda ry'abahanga mu buhinzi. Amafaranga yo kwinjira ni 10000 FRW. Nimero yo kwishyuriraho: 0786802046. Uwishyurwa ni Thierry Niyogisubizo. Hinga Nexus izagenzura ubwishyu n'ubusabe bwawe mbere yo kwemeza ko winjira muri panel.",
 
   agronomistLoginNote:
     "Aba agronome biyandikisha hano bakemezwa na Hinga Nexus. Usanzwe wemejwe? Injira ukoresheje imeri n'ijambo ry'ibanga.",
@@ -1040,13 +1040,13 @@ const fr: BazaDict = {
   agronomistRegisterTitle:
     'Demander à rejoindre le panel des agronomes',
   agronomistRegisterSubtitle:
-    "Rejoignez notre réseau professionnel d'agronomes. Les frais d'adhésion sont de 2500 FRW.",
+    "Rejoignez notre réseau professionnel d'agronomes. Les frais d'adhésion sont de 10000 FRW.",
 
   agronomistPaymentInstructions:
-    "Votre candidature au panel des agronomes a été soumise. Pour rejoindre le panel, veuillez payer les frais d'adhésion de 2500 FRW au 0786802046, au nom de Thierry Niyogisubizo. Hinga Nexus vérifiera le paiement et examinera votre candidature avant d'approuver votre accès au panel.",
+    "Votre candidature au panel des agronomes a été soumise. Pour rejoindre le panel, veuillez payer les frais d'adhésion de 10000 FRW au 0786802046, au nom de Thierry Niyogisubizo. Hinga Nexus vérifiera le paiement et examinera votre candidature avant d'approuver votre accès au panel.",
 
   agronomistEmailConfirmPaymentInstructions:
-    "Votre compte a été créé, mais vous devez d'abord confirmer votre adresse e-mail. Connectez-vous ensuite avec la même adresse e-mail et le même mot de passe pour terminer votre candidature. Frais d'adhésion : 2500 FRW. Numéro de paiement : 0786802046. Bénéficiaire : Thierry Niyogisubizo. Hinga Nexus vérifiera le paiement et examinera votre candidature avant d'approuver votre accès au panel.",
+    "Votre compte a été créé, mais vous devez d'abord confirmer votre adresse e-mail. Connectez-vous ensuite avec la même adresse e-mail et le même mot de passe pour terminer votre candidature. Frais d'adhésion : 10000 FRW. Numéro de paiement : 0786802046. Bénéficiaire : Thierry Niyogisubizo. Hinga Nexus vérifiera le paiement et examinera votre candidature avant d'approuver votre accès au panel.",
 
   agronomistLoginNote:
     'Les agronomes s’inscrivent ici et sont approuvés par Hinga Nexus. Déjà approuvé ? Connectez-vous avec votre e-mail et mot de passe.',
@@ -1212,13 +1212,13 @@ const sw: BazaDict = {
   agronomistRegisterTitle:
     'Omba kujiunga na Jopo la Wataalamu wa Kilimo',
   agronomistRegisterSubtitle:
-    'Jiunge na mtandao wetu wa wataalamu wa kilimo. Ada ya uanachama ni FRW 2500.',
+    'Jiunge na mtandao wetu wa wataalamu wa kilimo. Ada ya uanachama ni FRW 10000.',
 
   agronomistPaymentInstructions:
-    'Ombi lako la kujiunga na Jopo la Wataalamu wa Kilimo limewasilishwa. Ili kujiunga na jopo, lipa ada ya uanachama ya FRW 2500 kupitia 0786802046, kwa jina la Thierry Niyogisubizo. Hinga Nexus itathibitisha malipo na kukagua ombi lako kabla ya kuidhinisha ufikiaji wa jopo.',
+    'Ombi lako la kujiunga na Jopo la Wataalamu wa Kilimo limewasilishwa. Ili kujiunga na jopo, lipa ada ya uanachama ya FRW 10000 kupitia 0786802046, kwa jina la Thierry Niyogisubizo. Hinga Nexus itathibitisha malipo na kukagua ombi lako kabla ya kuidhinisha ufikiaji wa jopo.',
 
   agronomistEmailConfirmPaymentInstructions:
-    'Akaunti yako imefunguliwa, lakini lazima kwanza uthibitishe barua pepe yako. Kisha ingia kwa kutumia barua pepe na nenosiri hilohilo ili kukamilisha ombi lako la kujiunga na jopo la wataalamu wa kilimo. Ada ya uanachama: FRW 2500. Namba ya malipo: 0786802046. Jina la mpokeaji: Thierry Niyogisubizo. Hinga Nexus itathibitisha malipo na kukagua ombi lako kabla ya kuidhinisha ufikiaji wa jopo.',
+    'Akaunti yako imefunguliwa, lakini lazima kwanza uthibitishe barua pepe yako. Kisha ingia kwa kutumia barua pepe na nenosiri hilohilo ili kukamilisha ombi lako la kujiunga na jopo la wataalamu wa kilimo. Ada ya uanachama: FRW 10000. Namba ya malipo: 0786802046. Jina la mpokeaji: Thierry Niyogisubizo. Hinga Nexus itathibitisha malipo na kukagua ombi lako kabla ya kuidhinisha ufikiaji wa jopo.',
 
   agronomistLoginNote:
     'Wataalamu wanajisajili hapa na kuidhinishwa na Hinga Nexus. Tayari umethibitishwa? Ingia kwa barua pepe na nenosiri.',
