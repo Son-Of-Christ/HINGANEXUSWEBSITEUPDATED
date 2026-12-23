@@ -14,7 +14,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { supabase } from '@/lib/supabase';
 import type { CompanySettings } from '@/lib/types';
 
-/** Site navigation stays inside the slide-out menu at every screen width. */
+/** changes sites Site navigation stays inside the slide-out menu at every screen width. */
 export function Navbar({ settings }: { settings: CompanySettings | null }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
