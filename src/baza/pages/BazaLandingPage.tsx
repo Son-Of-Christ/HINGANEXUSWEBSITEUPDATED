@@ -78,8 +78,7 @@ const FAQ = [
   },
     {
     q: 'Why Agronomist Registration is Paid',
-    a: 'Our current registration model helps us attract committed agronomists with relevant professional expertise and build a trusted network where farmers can access reliable agricultural advice. However, we believe financial barriers should not limit participation'.
-        'With support from donors, development partners, and agricultural institutions, our long-term vision is to eliminate registration fees and make BazaAgronome completely free for both farmers and agronomists'.,
+    a: 'Our current registration model helps us attract committed agronomists with relevant professional expertise and build a trusted network where farmers can access reliable agricultural advice. However, we believe financial barriers should not limit participation  With support from donors, development partners, and agricultural institutions, our long-term vision is to eliminate registration fees and make BazaAgronome completely free for both farmers and agronomists.', 
   },
 ];
 
