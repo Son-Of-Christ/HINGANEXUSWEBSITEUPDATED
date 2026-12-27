@@ -50,7 +50,7 @@ const FAQ = [
   },
   {
     q: 'How much does it cost to ask an agronomist?',
-    a: 'Creating a BazaAgronome account and sending questions to an agronomist is free.',
+    a: 'Creating a BazaAgronome Farmer account and sending questions to an agronomist is totaly free.',
   },
   {
     q: 'Who are the agronomists?',
@@ -75,6 +75,11 @@ const FAQ = [
   {
     q: 'Why Join BazaAgronome as an Agronomist',
     a: 'You are joining a panel of Agronomists which can be reached for Agriculture research and Consultation. Also if you get Higher Rating you receive Award Provided by HingaNexus to the Top Agronomists',
+  },
+    {
+    q: 'Why Agronomist Registration is Paid',
+    a: 'Our current registration model helps us attract committed agronomists with relevant professional expertise and build a trusted network where farmers can access reliable agricultural advice. However, we believe financial barriers should not limit participation'.
+        'With support from donors, development partners, and agricultural institutions, our long-term vision is to eliminate registration fees and make BazaAgronome completely free for both farmers and agronomists'.,
   },
 ];
 
@@ -163,6 +168,9 @@ export function BazaLandingPage() {
     keywords: [
       'BazaAgronome',
       'Baza Agronome',
+      'Bazagoronome',
+      'BazaAgoronome',
+      'Baza Agoronome',
       'BazaAgoronome',
       'Baza Agronorome',
       'Baza Agronome Rwanda',
