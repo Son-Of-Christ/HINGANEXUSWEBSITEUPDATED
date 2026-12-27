@@ -122,8 +122,8 @@ export function BazaLandingPage() {
         ],
         serviceType: 'Agricultural consultation',
         description: SEO_DESCRIPTION,
-        url: 'https://hinganexus.com/baza-agronome',
-        provider: { '@type': 'Organization', name: 'HINGANEXUS Company Ltd', url: 'https://hinganexus.com' },
+        url: 'https://WWW.hinganexus.com/baza-agronome',
+        provider: { '@type': 'Organization', name: 'HINGANEXUS Company Ltd', url: 'https://WWW.hinganexus.com' },
         areaServed: [
           { '@type': 'Country', name: 'Rwanda' },
           { '@type': 'Place', name: 'East Africa' },
@@ -147,10 +147,10 @@ export function BazaLandingPage() {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         name: 'BazaAgronome – Ask an Agronomist',
-        url: 'https://hinganexus.com/baza-agronome',
+        url: 'https://WWW.hinganexus.com/baza-agronome',
         description: SEO_DESCRIPTION,
         inLanguage: ['rw', 'en', 'fr', 'sw'],
-        isPartOf: { '@type': 'WebSite', name: 'HINGANEXUS', url: 'https://hinganexus.com' },
+        isPartOf: { '@type': 'WebSite', name: 'HINGANEXUS', url: 'https://WWW.hinganexus.com' },
         about: {
           '@type': 'Thing',
           name: 'Agricultural consultation',
