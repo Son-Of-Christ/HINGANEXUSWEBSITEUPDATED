@@ -299,7 +299,7 @@ function IntroductionSection() {
               <p className="font-display text-3xl font-bold text-primary-500">
                 <StatCounter value={3} suffix="" />
               </p>
-              <p className="text-sm font-medium text-gray-600">Core Pillars:<br />Agriculture Research ·  Innovation · Live Stock Farming</p>
+              <p className="text-sm font-medium text-gray-600">Core Pillars:<br />Agriculture Research ·  Innovation · LiveStock Farming</p>
             </div>
           </div>
         </Reveal>
