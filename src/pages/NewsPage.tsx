@@ -5,6 +5,7 @@ import { useContent, Spinner, ErrorState, EmptyState } from '@/hooks/useContent'
 import { SectionHeading, Reveal, ContentImage } from '@/components/ui';
 import { formatDate } from '@/lib/utils';
 import type { NewsArticle } from '@/lib/types';
+import DOMPurify from 'dompurify';
 
 export function NewsListPage() {
   useSeo({
@@ -183,11 +184,12 @@ export function NewsArticlePage({ slug }: { slug: string }) {
             {article.excerpt}
           </p>
           <div className="mt-8 space-y-5">
-            {article.content.split(/\n{2,}/).map((para, i) => (
-              <p key={i} className="text-base leading-relaxed text-gray-700">
-                {para}
-              </p>
-            ))}
+           <div
+  className="article-content text-base leading-relaxed text-gray-700"
+  dangerouslySetInnerHTML={{
+    __html: DOMPurify.sanitize(article.content || ''),
+  }}
+/>
           </div>
           <div className="mt-12 flex items-center justify-between border-t border-gray-100 pt-8">
             <Link to="/news" className="btn-outline">
