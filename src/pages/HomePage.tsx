@@ -294,7 +294,11 @@ function IntroductionSection() {
         </Reveal>
         <Reveal delay={150}>
           <div className="relative">
-            <GradientArtwork variant="greenhouse" className="aspect-[4/3] w-full rounded-3xl shadow-2xl shadow-primary-900/20" />
+               <img
+      src="/public/pavuro.jpg"
+      alt="Modern greenhouse agriculture at HINGANEXUS"
+      className="aspect-[4/3] w-full rounded-3xl object-cover shadow-2xl shadow-primary-900/20"
+    />
             <div className="absolute -bottom-6 -left-6 hidden rounded-2xl bg-white p-6 shadow-xl sm:block">
               <p className="font-display text-3xl font-bold text-primary-500">
                 <StatCounter value={3} suffix="" />
