@@ -295,7 +295,7 @@ function IntroductionSection() {
         <Reveal delay={150}>
           <div className="relative">
                <img
-      src="/public/pavuro.jpg"
+      src="/pavuro.jpg"
       alt="Modern greenhouse agriculture at HINGANEXUS"
       className="aspect-[4/3] w-full rounded-3xl object-cover shadow-2xl shadow-primary-900/20"
     />
